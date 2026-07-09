@@ -1,0 +1,57 @@
+canonical_identifier: bkk:krp/KR4k0176/kf/v1
+canonical_location: https://kanripo.org/bkk/KR4k0176/kf/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0176_000-kf.yaml, hash: 'sha256:186158c10a96545c541dad229b1ca7f7880016ec3a105e294c3ef17dcf2cfaee'}
+  - {seq: 1, filename: KR4k0176_001-kf.yaml, hash: 'sha256:91b57828c3471869c6bb87ce74231905c90855d98d0373cd49d26f20e3066c48'}
+  - {seq: 2, filename: KR4k0176_002-kf.yaml, hash: 'sha256:c9f805c0394b44111119a60c18dbc00fa9d811c9a91ab135588623c92ffe466b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0176_000-kf.markers.yaml, hash: 'sha256:8baf48ac071af27117a91360c197531f5b809b0587b3ac234d22f93c697479e2'}
+  - {seq: 1, role: markers, filename: assets/KR4k0176_001-kf.markers.yaml, hash: 'sha256:6cb396b696ca330f7dfc510630e38f900513f15dc492bc9347eb7d362638343a'}
+  - {seq: 2, role: markers, filename: assets/KR4k0176_002-kf.markers.yaml, hash: 'sha256:aeee2a7f00200ea3f19023bc608581d9d58437c1cb324f561e5fc90d7a529559'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0176_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 867
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4k0176_kf_001-h.1
+    span:
+    - body
+    - 0
+    - 28398
+  label: 第一回楔子
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4k0176_kf_002-h.1
+    span:
+    - body
+    - 0
+    - 21533
+  label: 第四回旅順鳴琴名士合併
+  type: section
+  level: 1
+metadata:
+  title: 新中國未來記
+  identifiers:
+    krp: KR4k0176
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0176.xml
+  edition:
+    short: kf
+hash: sha256:aa76355d06f9e0657ec3c85ba5836a9e49dc859ac646749de18a14ed6b85a77f
